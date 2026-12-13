@@ -1,0 +1,6 @@
+name = "kupapLimits"
+version = "0.1.0"
+defaultTargets = ["KupapLimits"]
+
+[[lean_lib]]
+name = "KupapLimits"
